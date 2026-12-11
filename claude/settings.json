@@ -31,7 +31,6 @@
     "padding": 0
   },
   "tui": "fullscreen",
-  "skipDangerousModePermissionPrompt": true,
   "theme": "auto",
   "preferredNotifChannel": "auto",
   "agentPushNotifEnabled": true,
